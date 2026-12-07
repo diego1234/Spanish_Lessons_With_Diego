@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Practise English with a Cristiano Ronaldo interview. Video, grammar, vocabulary and interactive activities with Tutor Diego Monduela.">
+<title>Learn English with Cristiano Ronaldo | Diego Monduela</title>
+<style>
+:root{--navy:#102b46;--blue:#1769aa;--gold:#e3ad42;--ink:#17212b;--muted:#637386;--bg:#f4f7fa;--white:#fff;--line:#e1e8ef;--green:#18794e;--red:#b83c3c}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input,textarea{font:inherit}button{cursor:pointer}
+header{position:sticky;top:0;z-index:10;background:var(--navy);color:#fff}
+nav{max-width:1080px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{font-weight:800;letter-spacing:.04em}.brand small{display:block;color:#cbd9e6;font-size:10px;font-weight:500;letter-spacing:.14em}
+.links{display:flex;gap:18px;flex-wrap:wrap}.links a{color:#eaf1f7;text-decoration:none;font-size:13px}.links a:hover{color:var(--gold)}
+.hero{background:linear-gradient(120deg,#102b46,#1b6088);color:white;padding:54px 20px}
+.hero-inner{max-width:1080px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.eyebrow{color:#f2c96f;text-transform:uppercase;letter-spacing:.15em;font-size:11px;font-weight:800}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.04em;margin:12px 0}
+.hero p{max-width:650px;color:#e1edf6;font-size:17px;margin:0}
+.hero-note{max-width:250px;padding:18px;border:1px solid #ffffff40;border-radius:15px;background:#ffffff12}
+.hero-note b{display:block;font-size:18px}.hero-note span{font-size:13px;color:#dce8f1}
+main{max-width:1080px;margin:auto;padding:24px 20px 65px}
+section{margin:38px 0}.heading{margin-bottom:17px}.heading small{color:var(--blue);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:11px}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.2;margin:4px 0 6px;letter-spacing:-.025em}
+.heading p,.muted{color:var(--muted);margin:0}
+.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px}
+.video-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:16px;align-items:start}
+.video-box{background:#071421;border-radius:15px;overflow:hidden}
+video{display:block;width:100%;max-height:530px;background:#05090e}
+.video-caption{color:#dce8f1;padding:10px 14px;font-size:12px}
+.transcript{max-height:450px;overflow:auto}
+.line{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:12px 8px;border-bottom:1px solid var(--line);border-radius:9px;cursor:pointer}
+.line:last-child{border:0}.line:hover,.line.active{background:#edf5fb}.line.active{box-shadow:inset 3px 0 var(--blue)}
+.time{font-weight:800;color:var(--blue);font-size:13px}.line p{margin:0}.translation{display:block;color:var(--muted);font-size:13px;margin-top:3px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.lesson h3,.card h3{margin:0 0 8px;font-size:18px}
+.formula{background:#eef4f9;border-left:3px solid var(--blue);padding:9px 12px;border-radius:7px;font-weight:700;margin:10px 0}
+.example{border:1px solid var(--line);border-radius:9px;padding:9px 12px;margin-top:8px}.example b{color:var(--navy)}
+.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;min-width:480px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line)}th{background:#edf3f8;color:var(--navy);font-size:13px}
+.controls{display:flex;gap:9px;flex-wrap:wrap;margin:12px 0}
+input[type=search],input[type=text],textarea{width:100%;border:1px solid #cbd5df;border-radius:9px;padding:10px 12px;background:#fff}
+.controls input{max-width:300px}
+.btn{border:0;border-radius:9px;padding:10px 15px;background:var(--navy);color:white;font-weight:700}
+.btn:hover{filter:brightness(1.12)}.btn.light{background:#eaf1f7;color:var(--navy)}.btn.gold{background:var(--gold);color:#17212b}
+.flash{min-height:155px;border-radius:14px;background:linear-gradient(135deg,#102b46,#1c6089);color:white;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;margin:12px 0}
+.flash strong{display:block;font-size:30px}.flash span{color:#dce8f1}
+.quiz-question{font-size:19px;font-weight:750;margin:10px 0 14px}
+.answers{display:grid;gap:8px}.answer{width:100%;text-align:left;border:1px solid #d3dee8;border-radius:9px;background:white;padding:11px 13px}
+.answer:hover{border-color:var(--blue);background:#f3f8fc}.answer:disabled{cursor:default}
+.answer.correct{background:#eaf7f0;border-color:var(--green)}.answer.wrong{background:#fff0f0;border-color:var(--red)}
+.feedback{margin-top:12px;padding:10px 12px;border-radius:9px;background:#edf4fa;color:var(--navy);min-height:42px}
+.progress{height:7px;background:#e7edf3;border-radius:20px;overflow:hidden;margin:12px 0}.progress span{height:100%;display:block;background:var(--gold);width:0}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.tile{border:1px solid #cbd8e4;background:#f7fafc;color:var(--navy);padding:8px 12px;border-radius:8px;font-weight:700}
+.tile:disabled{opacity:.35}.sentence{min-height:48px;border:2px dashed #bdcbd8;border-radius:10px;padding:8px;display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+footer{background:var(--navy);color:#dce8f1;text-align:center;padding:25px 15px}footer b{color:white}
+@media(max-width:760px){.hero-inner,.video-grid{display:grid;grid-template-columns:1fr}.hero-note{max-width:none}.links{gap:10px}nav{align-items:flex-start;flex-direction:column}.transcript{max-height:330px}}
+@media(max-width:560px){main{padding:18px 14px 45px}.hero{padding:40px 16px}.grid{grid-template-columns:1fr}.card{padding:16px}.links a{font-size:12px}}
+</style>
+</head>
+<body>
+<header><nav>
+  <div class="brand">DIEGO MONDUELA<small>ENGLISH THROUGH REAL-LIFE TOPICS</small></div>
+  <div class="links"><a href="#video">Video</a><a href="#grammar">Grammar</a><a href="#verbs">Verbs</a><a href="#vocabulary">Vocabulary</a><a href="#practice">Practice</a></div>
+</nav></header>
+
+<div class="hero"><div class="hero-inner">
+  <div><div class="eyebrow">Interactive English lesson</div>
+    <h1>Learn English with Cristiano Ronaldo</h1>
+    <p>Watch a short interview, learn useful English and practise what you have learned.</p>
+  </div>
+  <div class="hero-note"><b>Watch. Learn. Practise.</b><span>Short explanations, Spanish support and interactive activities.</span></div>
+</div></div>
+
+<main>
+<section id="video">
+  <div class="heading"><small>01 · Watch and listen</small><h2>Listen to the interview</h2><p>Play the video or select a sentence to jump to that moment.</p></div>
+  <div class="video-grid">
+    <div class="video-box">
+      <video id="video" controls preload="metadata" playsinline>
+        <source src="https://res.cloudinary.com/oxkbcyki/video/upload/v1796679169/Cristiano.mp4" type="video/mp4">
+        <track src="cristiano-spanish.vtt" kind="subtitles" srclang="es" label="Español" default>
+        Your browser does not support HTML video.
+      </video>
+      <div class="video-caption">Cristiano Ronaldo · English listening practice</div>
+    </div>
+    <div class="card transcript" id="transcript">
+      <h3>Transcript</h3>
+      <div class="line" data-time="0"><span class="time">0:00</span><p>I don't drink, I don't smoke, I don't have tattoos, I don't want to impress anyone.<span class="translation">No bebo, no fumo, no tengo tatuajes y no quiero impresionar a nadie.</span></p></div>
+      <div class="line" data-time="5"><span class="time">0:05</span><p>I just want to show the best of myself.<span class="translation">Solo quiero mostrar lo mejor de mí.</span></p></div>
+      <div class="line" data-time="11"><span class="time">0:11</span><p>I always strive for hard work, dedication, and excellence.<span class="translation">Siempre me esfuerzo por trabajar duro, demostrar dedicación y alcanzar la excelencia.</span></p></div>
+      <div class="line" data-time="17"><span class="time">0:17</span><p>My life and my success came from my work, because without a doubt, talent without hard work is nothing.<span class="translation">Mi vida y mi éxito surgieron de mi trabajo porque, sin duda, el talento sin trabajo duro no es nada.</span></p></div>
+    </div>
+  </div>
+  <p class="muted" style="font-size:12px;margin-top:8px">Note: keep the subtitle file <b>cristiano-spanish.vtt</b> in the same folder as this HTML file.</p>
+</section>
+
+<section id="grammar">
+  <div class="heading"><small>02 · Grammar</small><h2>Four useful tenses</h2><p>Start with these common forms. Learn the pattern and notice the example.</p></div>
+  <div class="grid">
+    <article class="card lesson"><h3>Present Simple</h3><p class="muted">Habits and routines.</p><div class="formula">Subject + verb (+ s/es)</div><div class="example"><b>He works hard every day.</b><br><span class="translation">Él trabaja duro todos los días.</span></div></article>
+    <article class="card lesson"><h3>Past Simple</h3><p class="muted">Finished actions in the past.</p><div class="formula">Subject + past verb</div><div class="example"><b>He worked hard yesterday.</b><br><span class="translation">Él trabajó duro ayer.</span></div></article>
+    <article class="card lesson"><h3>Present Perfect</h3><p class="muted">Past actions connected to now.</p><div class="formula">have / has + past participle</div><div class="example"><b>He has won many trophies.</b><br><span class="translation">Ha ganado muchos trofeos.</span></div></article>
+    <article class="card lesson"><h3>Future with WILL</h3><p class="muted">Predictions and promises.</p><div class="formula">will + base verb</div><div class="example"><b>Hard work will help you improve.</b><br><span class="translation">El trabajo duro te ayudará a mejorar.</span></div></article>
+  </div>
+  <div class="card" style="margin-top:14px"><h3>Remember</h3><p><b>Past Simple:</b> I saw the match yesterday.</p><p><b>Present Perfect:</b> I've seen that match.</p><p class="muted">Use the Past Simple with a finished past time, such as yesterday or last year.</p></div>
+</section>
+
+<section id="verbs">
+  <div class="heading"><small>03 · Verb bank</small><h2>10 essential verbs</h2><p>Learn the three forms and their Spanish meanings.</p></div>
+  <div class="card">
+    <div class="controls"><input id="search" type="search" placeholder="Search English or Spanish..."></div>
+    <div class="table-wrap"><table><thead><tr><th>Base</th><th>Past</th><th>Participle</th><th>Español</th></tr></thead><tbody id="verbRows"></tbody></table></div>
+    <div class="controls"><button class="btn light" id="randomVerb">Study a random verb</button></div>
+    <div class="flash" id="verbFlash"><div><span>VERB FLASHCARD</span><strong>Ready?</strong><span>Choose the button to practise.</span></div></div>
+  </div>
+</section>
+
+<section id="vocabulary">
+  <div class="heading"><small>04 · Vocabulary</small><h2>Words from the lesson</h2><p>Think of the meaning first. Then reveal the Spanish translation.</p></div>
+  <div class="card">
+    <div class="muted" id="vocabCount">Card 1 of 8</div>
+    <div class="flash" id="vocabCard"><div><span>VOCABULARY</span><strong id="word">strive</strong><span id="wordHint">What does it mean in Spanish?</span></div></div>
+    <div class="controls"><button class="btn gold" id="reveal">Show meaning</button><button class="btn light" id="nextWord">Next word</button><button class="btn light" id="speak">🔊 Listen</button></div>
+    <div class="feedback" id="meaning" hidden></div>
+  </div>
+</section>
+
+<section id="practice">
+  <div class="heading"><small>05 · Practice</small><h2>Test what you know</h2><p>Choose an answer. Read the explanation and try again.</p></div>
+  <div class="grid">
+    <div class="card">
+      <h3>Quick grammar quiz</h3>
+      <div class="progress"><span id="bar"></span></div>
+      <p class="muted" id="quizCount">Question 1 of 5</p>
+      <div class="quiz-question" id="question"></div>
+      <div class="answers" id="answers"></div>
+      <div class="feedback" id="quizFeedback" aria-live="polite">Choose the best answer.</div>
+      <div class="controls"><button class="btn" id="nextQuestion" disabled>Next question</button><button class="btn light" id="restart">Start again</button></div>
+      <p class="muted" id="score">Score: 0</p>
+    </div>
+    <div class="card">
+      <h3>Build a sentence</h3>
+      <p class="muted" id="prompt">Put the words in the correct order.</p>
+      <div class="sentence" id="sentence"><span class="muted">Your sentence will appear here.</span></div>
+      <div class="tiles" id="tiles"></div>
+      <div class="controls"><button class="btn" id="checkSentence">Check</button><button class="btn light" id="undo">Undo</button><button class="btn light" id="newSentence">New sentence</button></div>
+      <div class="feedback" id="sentenceFeedback">Choose the words in order.</div>
+    </div>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3>Speaking challenge</h3>
+    <p class="muted" id="speakingPrompt">What do you do every day to improve yourself? Use the Present Simple.</p>
+    <textarea id="studentAnswer" rows="3" placeholder="Write your answer here..."></textarea>
+    <div class="controls"><button class="btn light" id="newPrompt">New question</button></div>
+    <p class="muted">Say your answer aloud first. Then write it down.</p>
+  </div>
+</section>
+</main>
+
+<footer><b>Tutor Diego Monduela</b><br>Learn with context. Practise with purpose.</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const verbs=[
+ ["be","was / were","been","ser / estar"],
+ ["have","had","had","tener / haber"],
+ ["do","did","done","hacer"],
+ ["say","said","said","decir"],
+ ["go","went","gone","ir"],
+ ["get","got","got / gotten","conseguir / obtener"],
+ ["make","made","made","hacer / crear"],
+ ["know","knew","known","saber / conocer"],
+ ["think","thought","thought","pensar"],
+ ["take","took","taken","tomar / llevar"]
+];
+function renderVerbs(){
+ const q=$("search").value.trim().toLowerCase();
+ const rows=verbs.filter(v=>v.join(" ").toLowerCase().includes(q));
+ $("verbRows").innerHTML=rows.map(v=>`<tr>${v.map(x=>`<td>${x}</td>`).join("")}</tr>`).join("");
+ if(!rows.length)$("verbRows").innerHTML='<tr><td colspan="4">No verbs found.</td></tr>';
+}
+$("search").addEventListener("input",renderVerbs);renderVerbs();
+$("randomVerb").addEventListener("click",()=>{
+ const v=verbs[Math.floor(Math.random()*verbs.length)];
+ $("verbFlash").innerHTML=`<div><span>ESSENTIAL VERB</span><strong>${v[0]}</strong><span>Past: ${v[1]}<br>Participle: ${v[2]}<br>${v[3]}</span></div>`;
+});
+const vocab=[
+ ["strive","esforzarse","I strive to improve every day."],
+ ["hard work","trabajo duro","Hard work helps you reach your goals."],
+ ["dedication","dedicación","Success requires dedication."],
+ ["excellence","excelencia","She works hard to achieve excellence."],
+ ["impress","impresionar","You don't need to impress anyone."],
+ ["talent","talento","Talent needs practice."],
+ ["success","éxito","His success came from hard work."],
+ ["without a doubt","sin duda","Without a doubt, practice helps."]
+];
+let vi=0,revealed=false;
+function showVocab(){
+ revealed=false;$("word").textContent=vocab[vi][0];$("wordHint").textContent="Think of the Spanish meaning.";
+ $("meaning").hidden=true;$("vocabCount").textContent=`Card ${vi+1} of ${vocab.length}`;
+}
+$("reveal").addEventListener("click",()=>{
+ if(revealed)return;revealed=true;$("meaning").hidden=false;
+ $("meaning").innerHTML=`<b>${vocab[vi][1]}</b><br>${vocab[vi][2]}`;
+ $("wordHint").textContent="Read the example aloud.";
+});
+$("nextWord").addEventListener("click",()=>{vi=(vi+1)%vocab.length;showVocab();});
+$("speak").addEventListener("click",()=>{
+ if(!("speechSynthesis" in window)){$("meaning").hidden=false;$("meaning").textContent="Audio is not available in this browser.";return;}
+ speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(vocab[vi][0]);u.lang="en-US";speechSynthesis.speak(u);
+});
+showVocab();
+
+const questions=[
+ ["He ___ hard every day.",["work","works","working"],1,"Present Simple: add -s with he, she and it."],
+ ["They ___ the match yesterday.",["win","have won","won"],2,"Use the Past Simple with yesterday."],
+ ["She has ___ many trophies.",["win","won","winning"],1,"Present Perfect = have/has + past participle."],
+ ["I think we ___ improve.",["will","are","did"],0,"Will can express a prediction."],
+ ["___ you ever played football?",["Did","Have","Are"],1,"Present Perfect questions use have/has."]
+];
+let qi=0,score=0,answered=false,order=[];
+function shuffle(a){return [...a].sort(()=>Math.random()-.5);}
+function loadQuestion(){
+ answered=false;
+ if(qi>=questions.length){
+  $("question").textContent=`Finished! Your score is ${score}/${questions.length}.`;
+  $("answers").innerHTML="";$("quizFeedback").textContent=score===5?"Excellent work!":"Good effort. Review the answers and try again.";
+  $("nextQuestion").disabled=true;$("nextQuestion").textContent="Completed";$("bar").style.width="100%";
+  $("quizCount").textContent="Challenge completed";return;
+ }
+ const q=questions[qi];order=shuffle(q[1].map((label,i)=>({label,correct:i===q[2]})));
+ $("question").textContent=q[0];$("quizCount").textContent=`Question ${qi+1} of ${questions.length}`;
+ $("answers").innerHTML=order.map((a,i)=>`<button class="answer" data-i="${i}">${a.label}</button>`).join("");
+ [...$("answers").children].forEach(b=>b.addEventListener("click",()=>answer(Number(b.dataset.i))));
+ $("quizFeedback").textContent="Choose the best answer.";$("nextQuestion").disabled=true;
+ $("nextQuestion").textContent=qi===questions.length-1?"See result":"Next question";
+ $("bar").style.width=`${qi/questions.length*100}%`;$("score").textContent=`Score: ${score}`;
+}
+function answer(i){
+ if(answered)return;answered=true;const correct=order[i].correct;if(correct)score++;
+ [...$("answers").children].forEach((b,j)=>{b.disabled=true;if(order[j].correct)b.classList.add("correct");else if(j===i)b.classList.add("wrong");});
+ $("quizFeedback").textContent=(correct?"Correct! ":"Not quite. ")+questions[qi][3];
+ $("nextQuestion").disabled=false;$("score").textContent=`Score: ${score}`;
+}
+$("nextQuestion").addEventListener("click",()=>{if(qi<questions.length){qi++;loadQuestion();}});
+$("restart").addEventListener("click",()=>{qi=0;score=0;$("nextQuestion").textContent="Next question";loadQuestion();});
+loadQuestion();
+
+const sentenceSets=[
+ {prompt:"Present Simple: Él entrena todos los días.",words:["He","trains","every","day."],answer:"He trains every day."},
+ {prompt:"Present Perfect: He hecho todo lo posible.",words:["I","have","done","my","best."],answer:"I have done my best."},
+ {prompt:"Past Simple: Ella fue ayer.",words:["She","went","yesterday."],answer:"She went yesterday."},
+ {prompt:"Advice: Deberíamos trabajar duro.",words:["We","should","work","hard."],answer:"We should work hard."}
+];
+let si=-1,chosen=[],locked=false;
+function drawSentence(){
+ $("sentence").innerHTML=chosen.length?chosen.map(x=>`<span class="tile">${x.word}</span>`).join(""):'<span class="muted">Your sentence will appear here.</span>';
+}
+function newSentence(){
+ si=(si+1)%sentenceSets.length;chosen=[];locked=false;const c=sentenceSets[si];
+ $("prompt").textContent=c.prompt;$("sentenceFeedback").textContent="Choose the words in order.";
+ $("tiles").innerHTML=shuffle(c.words.map((word,id)=>({word,id}))).map(x=>`<button class="tile" data-id="${x.id}">${x.word}</button>`).join("");
+ [...$("tiles").children].forEach(b=>b.addEventListener("click",()=>{
+  if(locked||b.disabled)return;chosen.push({id:Number(b.dataset.id),word:b.textContent});b.disabled=true;drawSentence();
+ }));
+ drawSentence();
+}
+$("checkSentence").addEventListener("click",()=>{
+ if(locked)return;const c=sentenceSets[si],answer=chosen.map(x=>x.word).join(" ");
+ if(chosen.length!==c.words.length){$("sentenceFeedback").textContent="Use all the words first.";return;}
+ locked=true;$("sentenceFeedback").textContent=answer===c.answer?"Correct! Well done.":`Try again next time. Correct answer: ${c.answer}`;
+});
+$("undo").addEventListener("click",()=>{
+ if(locked||!chosen.length)return;const last=chosen.pop();const b=$("tiles").querySelector(`[data-id="${last.id}"]`);if(b)b.disabled=false;drawSentence();
+});
+$("newSentence").addEventListener("click",newSentence);newSentence();
+
+const prompts=[
+ "What do you do every day to improve yourself? Use the Present Simple.",
+ "What did you achieve last year? Use the Past Simple.",
+ "What have you learned recently? Use the Present Perfect.",
+ "What will you do to reach your next goal? Use WILL.",
+ "What advice would you give a young athlete? Use SHOULD."
+];
+$("newPrompt").addEventListener("click",()=>{
+ $("speakingPrompt").textContent=prompts[Math.floor(Math.random()*prompts.length)];$("studentAnswer").value="";
+});
+
+const video=$("video"),lines=[...document.querySelectorAll(".line")];
+lines.forEach(line=>line.addEventListener("click",()=>{
+ video.currentTime=Number(line.dataset.time);video.play().catch(()=>{});
+}));
+video.addEventListener("timeupdate",()=>{
+ let active=-1;lines.forEach((line,i)=>{if(video.currentTime>=Number(line.dataset.time))active=i;});
+ lines.forEach((line,i)=>line.classList.toggle("active",i===active));
+ if(active>=0)lines[active].scrollIntoView({block:"nearest",behavior:"smooth"});
+});
+</script>
+</body>
+</html>
